@@ -1,0 +1,20 @@
+{
+  "name": "dictobj",
+  "package": "dictobj",
+  "version": "1.0.0",
+  "title": "مكتبة dictobj — مكتبة dictobj للغة APL للغة APL",
+  "description": "مكتبة dictobj للغة APL. كلمات عربية للغة APL تلف حزمة dictobj.",
+  "entry": "dictobj_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dictobj"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dictobj"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dictobj"
+}
